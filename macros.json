@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "onlyInMinecraft": true,
+    "suppressTriggerInMinecraft": true,
+    "debounceMs": 30,
+    "windowClasses": ["GLFW30", "LWJGL"],
+    "processNames": ["javaw.exe", "java.exe"],
+    "alwaysOnTop": true
+  },
+  "macros": [
+    {
+      "id": "stun_slam",
+      "icon": "mace",
+      "name": "Stun Slam (1-Tick)",
+      "subtitle": "4 Axe > LMB > 2 Mace > LMB > X WC",
+      "steps": [
+        { "action": "key_tap", "key": "4", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "2", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "x", "holdMs": 10, "delayAfterMs": 0 }
+      ]
+    },
+    {
+      "id": "cart",
+      "icon": "cart",
+      "name": "Cart (Rail + TNT)",
+      "subtitle": "R Rail > RMB > C Cart > RMB > 1",
+      "steps": [
+        { "action": "key_tap", "key": "r", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "right", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "c", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "right", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "1", "holdMs": 8, "delayAfterMs": 0 }
+      ]
+    },
+    {
+      "id": "stun",
+      "icon": "axe",
+      "name": "Stun (Axe 2x)",
+      "subtitle": "4 Axe > LMB > LMB > 1",
+      "steps": [
+        { "action": "key_tap", "key": "4", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "1", "holdMs": 8, "delayAfterMs": 0 }
+      ]
+    },
+    {
+      "id": "anchor",
+      "icon": "anchor",
+      "name": "Anchor Pop",
+      "subtitle": "C Anchor > RMB > R Glow > RMB > 5 > RMB",
+      "steps": [
+        { "action": "key_tap", "key": "c", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "right", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "r", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "right", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "5", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "right", "holdMs": 10, "delayAfterMs": 0 }
+      ]
+    },
+    {
+      "id": "spear_slam",
+      "icon": "spear",
+      "name": "Spear Stun Slam",
+      "subtitle": "4 Axe > LMB > C Spear > LMB > X WC",
+      "steps": [
+        { "action": "key_tap", "key": "4", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "c", "holdMs": 6, "delayAfterMs": 2 },
+        { "action": "mouse_click", "button": "left", "holdMs": 10, "delayAfterMs": 42 },
+        { "action": "key_tap", "key": "x", "holdMs": 10, "delayAfterMs": 0 }
+      ]
+    }
+  ]
+}

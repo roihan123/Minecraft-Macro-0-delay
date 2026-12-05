@@ -1,0 +1,8 @@
+# Build outputs and local runtime state
+*.exe
+*.obj
+*.o
+*.pdb
+*.bmp
+*.log
+window_pos.ini
